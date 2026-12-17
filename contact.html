@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the Mode & Muse fashion store.">
+  <title>Mode & Muse | Contact</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">MODE <span>&</span> MUSE</a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">☼</button>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+      <h1>Let's talk style.</h1>
+      <p>Send us a message about a product, an order or just to say hello.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-note">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>A good conversation never goes out of style.</h2>
+        <p>This is a demonstration contact form for the web design assignment. It checks the information entered in the browser; it does not send messages to a real store.</p>
+        <p><strong>Email:</strong> hello@modeandmuse.example</p>
+        <p><strong>Location:</strong> Accra, Ghana</p>
+      </div>
+
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-field">
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" name="full-name" placeholder="Enter your name" required minlength="2">
+          <small class="error-message" id="name-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          <small class="error-message" id="email-error"></small>
+        </div>
+        <div class="form-field">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can we help?" required minlength="10"></textarea>
+          <small class="error-message" id="message-error"></small>
+        </div>
+        <button class="button" type="submit">Send message</button>
+        <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="index.html">MODE <span>&</span> MUSE</a>
+    <p>Style is personal. Make it yours.</p>
+    <small>© 2026 Mode & Muse. Student web design project.</small>
+  </footer>
+</body>
+</html>
